@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+      "pragmma-mcp-lab02-py": {
+        "type": "stdio",
+        "command": ".venv/bin/python",
+        "args": ["server.py"],
+        "env": {
+          "PYTHONUNBUFFERED": "1"
+        }
+      }
+    }
+  }
